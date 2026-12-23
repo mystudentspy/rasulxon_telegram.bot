@@ -2,4 +2,4 @@ from environs import Env
 env=Env()
 env.read_env()
 
-token= env.str("Token")
+token= env.str("TOKEN")

@@ -2,6 +2,9 @@ import asyncio,logging
 from aiogram import  Bot,Dispatcher
 from confing.settings import token
 from hendlers.start import rt as start
+from hendlers.help import rt as help
+from hendlers.mashina import rt as mashina
+
 
 dp=Dispatcher()
 
@@ -10,6 +13,8 @@ async def main():
 
     dp.include_routers(
         start,
+        help,
+        mashina,
     )
 
     await  dp.start_polling(bot)
